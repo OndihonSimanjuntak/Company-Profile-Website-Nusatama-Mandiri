@@ -1,0 +1,478 @@
+.logo_nav{
+  margin-right: 6%;
+}
+
+.kotak_asli{
+  margin-top: 50px;
+}
+.kotak{
+    margin-top: 10px;
+    width: 993px;
+}
+
+.logo_kotak{
+  height: 100px;
+  width: auto;
+}
+
+.container_selogan{
+    width: 100%;  
+}
+.title_1{
+    color: #ffffff;
+}
+.zoom:hover {
+  -ms-transform: scale(1.5); /* IE 9 */
+  -webkit-transform: scale(1.5); /* Safari 3-8 */
+  transform: scale(1.05); 
+}
+.Text{
+  color: #000;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 30px;
+  letter-spacing: -0.84px;
+}
+.text{
+  color: #000;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 30px;
+  letter-spacing: -0.84px;
+  text-align: justify;
+}
+.tabel_kegiatan{
+    padding-top: 30px;
+}
+.title_kegiatan{
+    margin-top: -30px;
+    color: #ffffff;
+    padding-bottom: 50px;
+}
+
+.Gbr_TentangKami{
+    background-image: url(Imags/Tentang_Kami.png);
+    background-size: 100%;
+    height: 381px;
+    width: 399px;
+}
+
+.Info_Conten{
+    padding-top: 50px;
+    margin-top: 10%;
+    width: 100%;
+    background-color: #FFB800;
+    position: relative;
+}
+
+.Tentangkami{
+    margin-top: 10%;
+}
+
+.title_tentangKami{
+  margin-left: 50px;
+  margin-top: 20px;
+}
+
+.foto_tentang{
+  width: fit-content;
+}
+
+.text_tentangKami{
+  margin: 50px;
+  padding-right: 100px;
+}
+
+.btn{
+    color: #ffffff;
+}
+.Social_Media_Iocn{
+    margin-top: 10%;
+}
+.Title_temukan_kami{
+  margin-top: 10%;
+    color: #FFB800;
+    padding-bottom: 50px;
+}
+.page-footer {
+    background-color: #FFB800;
+    color: #ffffff;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin-top: 100px;
+}
+.title_Pelanggan_Kami{
+  margin-top: 10%;
+  color: #FFB800;
+  margin-bottom: 30px;
+}
+
+.maps col-6{
+  overflow:hidden;
+  padding-bottom:56.25%;
+  position:relative;
+  height:0;
+
+}
+
+.maps col-6 iframe{
+  left:0;
+  top:0;
+  height:100%;
+  width:100%;
+  position:absolute;
+
+}
+
+.pelanggan_kami{
+    max-width: 12000px;
+    width: 95%;
+}
+.slider-wrapper {
+    position: relative;
+  }
+  
+  .slider-wrapper .slide-button {
+    position: absolute;
+    top: 50%;
+    outline: none;
+    border: none;
+    height: 50px;
+    width: 50px;
+    z-index: 5;
+    color: #fff;
+    display: flex;
+    cursor: pointer;
+    font-size: 2.2rem;
+    background: #000;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transform: translateY(-50%);
+  }
+  
+  .slider-wrapper .slide-button:hover {
+    background: #404040;
+  }
+  
+  .slider-wrapper .slide-button#prev-slide {
+    left: -25px;
+    display: none;
+  }
+  
+  .slider-wrapper .slide-button#next-slide {
+    right: -25px;
+  }
+  
+  .slider-wrapper .image-list {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 18px;
+    font-size: 0;
+    list-style: none;
+    margin-bottom: 30px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  
+  .slider-wrapper .image-list::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .slider-wrapper .image-list .image-item {
+    width: 325px;
+    height: 400px;
+    object-fit: cover;
+  }
+  
+  .container .slider-scrollbar {
+    height: 24px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+  }
+  
+  .slider-scrollbar .scrollbar-track {
+    background: #ccc;
+    width: 100%;
+    height: 2px;
+    display: flex;
+    align-items: center;
+    border-radius: 4px;
+    position: relative;
+  }
+  
+  .slider-scrollbar:hover .scrollbar-track {
+    height: 4px;
+  }
+  
+  .slider-scrollbar .scrollbar-thumb {
+    position: absolute;
+    background: #000;
+    top: 0;
+    bottom: 0;
+    width: 50%;
+    height: 100%;
+    cursor: grab;
+    border-radius: inherit;
+  }
+  
+  .slider-scrollbar .scrollbar-thumb:active {
+    cursor: grabbing;
+    height: 8px;
+    top: -2px;
+  }
+  
+  .slider-scrollbar .scrollbar-thumb::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: -10px;
+    bottom: -10px;
+  }
+
+  
+  /* Styles for mobile and tablets */
+  @media only screen and (min-width: 769px) and (max-width: 1023px) {
+    .slider-wrapper .slide-button {
+      display: none !important;
+    }
+  
+    .slider-wrapper .image-list {
+      gap: 10px;
+      margin-bottom: 15px;
+      scroll-snap-type: x mandatory;
+    }
+  
+    .slider-wrapper .image-list .image-item {
+      width: 280px;
+      height: 380px;
+    }
+  
+    .slider-scrollbar .scrollbar-thumb {
+      width: 20%;
+    }
+/* info tentang kami*/
+    .foto_tentang{
+      display: none;
+    }
+
+    .text_tentangKami{
+      width: max-content;
+    }
+
+    .title_tentangKami{
+      margin-left: 0px;
+    }
+
+    .Tentangkami {
+      margin-top: 25%;
+    }
+    .logo_kotak{
+      height: 60px;
+      width: 186px;
+    }
+    .kotak{
+      width: 500px;
+    }
+/*info lokasi*/
+    .maps{
+      width: 100%;
+      margin-bottom: 50px;
+    }
+    .iframe_maps{
+      width: 100%;
+      gap: 10px;
+    } 
+    .Social_Media_Iocn{
+      width: fit-content;
+    }
+    .Icons_SocialMedia{
+      width: fit-content;
+    }
+  }
+
+
+  @media only screen and (min-width: 375px) and (max-width: 768px){
+    .foto_tentang{
+      display: none;
+    }
+
+    .Text_header{
+      font-size: 15px;
+      line-height: 20px;
+    }
+
+    .logo_kotak{
+      height: 80px;
+      width: auto;
+    }
+    .kotak{
+      width: 300px;
+    }
+
+    .Tentangkami {
+      margin-top: 25%;
+    }
+    .text_tentangKami{
+      padding-right: 10px;
+      margin: 0px;
+      width: max-content;
+    }
+
+    .title_tentangKami{
+      margin-left: 0px;
+    }
+
+    .maps{
+      width: 100%;
+      margin-bottom: 50px;
+    }
+
+    .bawah_maps{
+      width: max-content;
+    }
+
+    .iframe_maps{
+      width: 100%;
+      gap: 10px;
+    }
+    .Social_Media_Iocn{
+      width: fit-content;
+      margin-top: 21%
+    }
+    .Icons_SocialMedia{
+      width: fit-content;
+    }
+  }
+
+  @media only screen and (min-width: 1024px) and (max-width: 1439px){
+    .text_center{
+      width: 100%;
+    }
+
+    .foto_tentang{
+      width: 300px;
+      margin: auto;
+      height: min-content;
+    } 
+
+    .logo_kotak{
+      height: 90px;
+      width: auto;
+    }
+
+    .kotak{
+      width: 720px;
+    }
+    .maps{
+      width: 100%;
+      margin-bottom: 50px;
+    }
+    .iframe_maps{
+      width: 100%;
+      gap: 10px;
+    }
+    .Social_Media_Iocn{
+      width: fit-content;
+      margin-top: 14%;
+    }
+    .Icons_SocialMedia{
+      width: fit-content;
+    }
+  }
+  @media only screen and (min-width: 320px) and (max-width: 374px){
+    .text_center{
+      height: 100px;
+    }
+    .Text_header{
+      font-size: 12px;
+      line-height: 15px;
+    }
+
+    .foto_tentang{
+      display: none;
+    }
+
+    .Tentangkami {
+      margin-top: 25%;
+      width: 275px;
+    }
+
+    .text_tentangKami{
+      padding-right: 0px;
+      margin: 0px;
+      width: max-content;
+      font-size: 16px;
+    }
+
+    .title_tentangKami{
+      margin-left: 0px;
+    }
+
+    .logo_kotak{
+      height: 45px;
+      width: auto;
+    }
+    .kotak{
+      width: 200px;
+      margin-top: 0px;
+    }
+
+    .kotak_asli{
+      margin-top: 50px;
+    }
+    
+    .maps{
+      width: 100%;
+      margin-bottom: 50px;
+    }
+    .iframe_maps{
+      width: 100%;
+      gap: 10px;
+    }
+
+    .bawah_maps{
+      width: max-content;
+    }
+
+    .Social_Media_Iocn{
+      width: fit-content;
+      margin-top: 50%;
+    }
+
+    .Icons_SocialMedia{
+      width: fit-content;
+    }
+
+    .pelanggan_kami{
+      max-width: 270px;
+    }
+  }
+
+  @media only screen and (min-width: 375px) and (max-width: 512px){
+    
+    .bawah_maps{
+      width: max-content;
+    }
+
+    .pelanggan_kami{
+      max-width: 325px;
+    }
+
+    .Social_Media_Iocn{
+      margin-top: 50%;
+    }
+
+  }
+
+  @media only screen and (min-width: 320px) and (max-width: 376px){
+    .text_footer{
+      font-size: 12px;
+    }
+
+
+  }
